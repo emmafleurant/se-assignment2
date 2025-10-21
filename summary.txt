@@ -1,0 +1,1 @@
+I learned about the Agile velocity and burndown charts. The Agile velocity helps teams knowing how long the project will take. The burndown charts help teams visualize a sprint or iteration.
