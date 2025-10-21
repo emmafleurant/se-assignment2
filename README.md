@@ -1,3 +1,4 @@
-#Emmanuela Fleurant-SEAssignment
 
-#Assignment covers project estimations, planning including velocity and burndown chart analysis and version control including Git and GitHub
+#Emmanuela Fleurant
+Assignment 2
+Assignment 2 covers planning, estimates, and version control
